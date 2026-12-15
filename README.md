@@ -194,6 +194,7 @@ Thanks to Ryan Volz this OOT module can also directly be installed as a Conda pa
 - added parameter for frame zero-padding
 - add low data-rate optimization support
 - add support of spreading factors smaller than 7
+- Fixed bytes
 
  	<font size="10"> [...](./Changelog.md)</font>
 
